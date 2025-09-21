@@ -1,0 +1,11 @@
+2025-09-21 15:59:07,392 - job_creation_streamlit - INFO - Job Creation Agent and Description Generator initialized successfully
+2025-09-21 15:59:07,397 - job_creation_streamlit - DEBUG - Conversation history cleaned: 1 messages
+2025-09-21 15:59:13,941 - job_creation_streamlit - DEBUG - Conversation history cleaned: 1 messages
+2025-09-21 15:59:13,944 - job_creation_streamlit - DEBUG - Processing user message: hi
+2025-09-21 15:59:13,944 - job_creation_streamlit - DEBUG - Before: form_state={'title': None, 'department': None, 'level': None, 'location': None, 'job_type': None, 'salary_range': None, 'description': None, 'requirements': None, 'responsibilities': None, 'benefits': None}, history_length=1
+2025-09-21 15:59:13,945 - job_creation_streamlit - DEBUG - Conversation history cleaned: 1 messages
+2025-09-21 15:59:13,945 - job_creation_streamlit - DEBUG - Next field: title
+2025-09-21 15:59:14,446 - job_creation_streamlit - DEBUG - Updated form_state: title = hi
+2025-09-21 15:59:14,446 - job_creation_streamlit - DEBUG - Next field: department
+2025-09-21 15:59:14,447 - job_creation_streamlit - DEBUG - After: form_state={'title': 'hi', 'department': None, 'level': None, 'location': None, 'job_type': None, 'salary_range': None, 'description': None, 'requirements': None, 'responsibilities': None, 'benefits': None}, history_length=3
+2025-09-21 15:59:14,471 - job_creation_streamlit - DEBUG - Conversation history cleaned: 3 messages

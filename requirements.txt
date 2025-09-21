@@ -1,0 +1,5 @@
+streamlit==1.38.0
+     requests==2.31.0
+     tenacity==8.5.0
+     sentence-transformers==3.0.1
+     torch==2.7.1
